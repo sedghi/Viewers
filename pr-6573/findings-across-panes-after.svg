@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="340" viewBox="0 0 680 340" role="img" aria-labelledby="findings-across-panes-after-title findings-across-panes-after-desc">
+  <title id="findings-across-panes-after-title">3.15: the finding decides where it shows</title>
+  <desc id="findings-across-panes-after-desc">The same three viewports: a CT, the lung kernel reconstruction of the same CT, and a PET. All three are planar viewports. The mask and the length from the loaded report show in all three, because their images match. The length that the reader drew stays on the CT, its own series, unless the hanging protocol shares it. The viewport grid keeps this for each viewport.</desc>
+  <defs>
+    <radialGradient id="hot">
+      <stop offset="0" stop-color="#fff0c0"/>
+      <stop offset=".35" stop-color="#ffa050"/>
+      <stop offset=".7" stop-color="#e07830" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#e07830" stop-opacity="0"/>
+    </radialGradient>
+    <g id="ct">
+      <rect x=".5" y=".5" width="203" height="117" rx="8" fill="#05090f" stroke="#2b4566"/>
+      <ellipse cx="102" cy="66" rx="80" ry="43" fill="#4f5a66" stroke="#a3aebb" stroke-width="2"/>
+      <ellipse cx="66" cy="63" rx="26" ry="29" fill="#0a0f15"/>
+      <ellipse cx="138" cy="63" rx="26" ry="29" fill="#0a0f15"/>
+      <path d="M58 52l-9 14M76 54l6 18M60 78l12 6M128 72l-8 12M146 76l8 7M134 50l-10 6" stroke="#26313d" stroke-width="1.2" fill="none"/>
+      <ellipse cx="102" cy="70" rx="14" ry="20" fill="#87929e"/>
+      <circle cx="102" cy="100" r="6.5" fill="#e8edf2"/>
+      <circle cx="145" cy="52" r="5" fill="#a3aebb"/>
+    </g>
+    <g id="lk">
+      <rect x=".5" y=".5" width="203" height="117" rx="8" fill="#05090f" stroke="#2b4566"/>
+      <ellipse cx="102" cy="66" rx="80" ry="43" fill="#3a434d" stroke="#c3ccd6" stroke-width="2"/>
+      <ellipse cx="66" cy="63" rx="26" ry="29" fill="#1d262f"/>
+      <ellipse cx="138" cy="63" rx="26" ry="29" fill="#1d262f"/>
+      <path d="M58 52l-9 14M76 54l6 18M60 78l12 6M128 72l-8 12M146 76l8 7M134 50l-10 6" stroke="#8a96a3" stroke-width="1.6" fill="none"/>
+      <ellipse cx="102" cy="70" rx="14" ry="20" fill="#59636e"/>
+      <circle cx="102" cy="100" r="6.5" fill="#ffffff"/>
+      <circle cx="145" cy="52" r="5" fill="#c3ccd6"/>
+    </g>
+    <g id="pet">
+      <rect x=".5" y=".5" width="203" height="117" rx="8" fill="#05090f" stroke="#2b4566"/>
+      <ellipse cx="102" cy="66" rx="80" ry="43" fill="#1b110b" stroke="#5a3418" stroke-width="1.5"/>
+      <ellipse cx="102" cy="70" rx="13" ry="18" fill="#8a4016" opacity=".6"/>
+      <circle cx="145" cy="52" r="18" fill="url(#hot)"/>
+    </g>
+    <path id="mask" d="M58 41C70 37 84 43 86 58S82 88 68 88 46 79 46 66 50 44 58 41Z" fill="#26d08a" fill-opacity=".42" stroke="#7af2b3" stroke-width="1.8"/>
+    <g id="rep"><path d="M130 43L160 62" stroke="#ffe49a" stroke-width="2.6"/><circle cx="130" cy="43" r="3.2" fill="#ffe49a"/><circle cx="160" cy="62" r="3.2" fill="#ffe49a"/></g>
+    <g id="own"><path d="M88 88L122 78" stroke="#5acce6" stroke-width="2.6"/><circle cx="88" cy="88" r="3.2" fill="#5acce6"/><circle cx="122" cy="78" r="3.2" fill="#5acce6"/></g>
+  </defs>
+  <rect x="1" y="1" width="678" height="338" rx="14" fill="#0f1b2d" stroke="#28415e" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" fill="#edf4ff">
+    <rect x="16" y="13" width="50" height="24" rx="12" fill="#0e3438" stroke="#3cc6a9" stroke-width="1"/>
+    <text x="41" y="30" font-size="14" font-weight="700" text-anchor="middle" fill="#4ee0bc">3.15</text>
+    <text x="78" y="31" font-size="17" font-weight="700">The finding decides<tspan dx="6" font-size="14" font-weight="400" fill="#8ea8c9">· one study, one frame of reference</tspan></text>
+    <use href="#ct" x="16" y="48"/><use href="#mask" x="16" y="48"/><use href="#rep" x="16" y="48"/><use href="#own" x="16" y="48"/>
+    <text x="26" y="66" font-size="14" font-weight="700">CT</text>
+    <use href="#lk" x="238" y="48"/><use href="#mask" x="238" y="48"/><use href="#rep" x="238" y="48"/>
+    <text x="248" y="66" font-size="14" font-weight="700">CT, lung kernel</text>
+    <use href="#pet" x="460" y="48"/><use href="#mask" x="460" y="48"/><use href="#rep" x="460" y="48"/>
+    <text x="470" y="66" font-size="14" font-weight="700">PET</text>
+    <rect x="50.0" y="173" width="136" height="24" rx="12" fill="#0e3438" stroke="#3cc6a9" stroke-width="1"/>
+    <text x="118" y="190" font-size="14" font-weight="700" text-anchor="middle" fill="#aefce8">planar viewport</text>
+    <rect x="272.0" y="173" width="136" height="24" rx="12" fill="#0e3438" stroke="#3cc6a9" stroke-width="1"/>
+    <text x="340" y="190" font-size="14" font-weight="700" text-anchor="middle" fill="#aefce8">planar viewport</text>
+    <rect x="494.0" y="173" width="136" height="24" rx="12" fill="#0e3438" stroke="#3cc6a9" stroke-width="1"/>
+    <text x="562" y="190" font-size="14" font-weight="700" text-anchor="middle" fill="#aefce8">planar viewport</text>
+    <rect x="16" y="207" width="648" height="119" rx="10" fill="#16263d" stroke="#2b4566" stroke-width="1"/>
+    <path d="M32 247H648M32 286H648" stroke="#2b4566"/>
+    <rect x="34" y="219" width="22" height="16" rx="6" fill="#26d08a" fill-opacity=".45" stroke="#7af2b3" stroke-width="1.6"/>
+    <path d="M35 272L55 260" stroke="#ffe49a" stroke-width="2.6"/><circle cx="35" cy="272" r="3" fill="#ffe49a"/><circle cx="55" cy="260" r="3" fill="#ffe49a"/>
+    <path d="M35 312L55 300" stroke="#5acce6" stroke-width="2.6"/><circle cx="35" cy="312" r="3" fill="#5acce6"/><circle cx="55" cy="300" r="3" fill="#5acce6"/>
+    <text x="70" y="232" font-size="15" font-weight="700">Mask</text>
+    <text x="262" y="232" font-size="14.5" fill="#4ee0bc">The grid shows it in every matching viewport</text>
+    <text x="70" y="271" font-size="15" font-weight="700">Length from the report</text>
+    <text x="262" y="271" font-size="14.5" fill="#4ee0bc">The grid shows it in every matching viewport</text>
+    <text x="70" y="311" font-size="15" font-weight="700">Your own length</text>
+    <text x="262" y="311" font-size="14.5" fill="#5acce6">Its own series, unless the protocol shares it</text>
+  </g>
+</svg>
